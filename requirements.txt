@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 fastapi
 uvicorn
 pandas
+=======
+streamlit
+pandas
+matplotlib
+>>>>>>> 74cce049b3b87e50349087d16ac07798e5f814e3
