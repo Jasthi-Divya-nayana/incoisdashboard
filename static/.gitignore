@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+sensor.db
+sensor.txt
+data/
+.env

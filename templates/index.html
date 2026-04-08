@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>INCOIS Dashboard</title>
+
+    <!-- Chart.js -->
+    <script src="/static/chart.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>INCOIS Wind Dashboard</h1>
+    <p>Multi-day sensor data visualization</p>
+
+    <div class="controls">
+        From: <input type="date" id="start">
+        To: <input type="date" id="end">
+
+        <select id="param">
+            <option value="WindSpeed">Wind Speed</option>
+            <option value="WindDirection">Wind Direction</option>
+            <option value="Pressure">Pressure</option>
+        </select>
+
+        <br><br>
+
+        <button onclick="loadData()">Load</button>
+        <button onclick="startLive()">Start Live</button>
+        <button onclick="stopLive()">Stop Live</button>
+        <button onclick="downloadCSV()">Download CSV</button>
+    </div>
+
+    <br>
+
+    <canvas id="chart" height="100"></canvas>
+
+    <h3>🌪️ Wind Direction Compass</h3>
+    <div id="compass">🧭</div>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
